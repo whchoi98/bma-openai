@@ -43,7 +43,7 @@ class Deployment:
             "agent_backend": "bma", "model": MODEL, "model_processing_scope": "app_region",
             "display_model": "Luna", "display_name": "AI-Powered AWS Operations Desk",
             "secret_file": "artifacts/deployment-secrets.json",
-            "source_repository": "/home/ec2-user/my-project/awsops",
+            "source_repository": "/home/ec2-user/my-project/dashboards/awsops",
             "e2e_directory": "artifacts/migration-east/e2e",
             "extended_e2e_directory": "artifacts/migration-east/e2e-extended",
             "ui_e2e_directory": "artifacts/migration-east/e2e-ui",
